@@ -3,9 +3,9 @@
 from pathlib import Path
 
 ENTRY = (
-    "Mash 1 can tuna with Greek yogurt, hot sauce, lemon, pickle, red onion "
-    "& black pepper; top cheddar, cucumber, crushed crackers—creamy, spicy, tangy, "
-    "crunchy in 4 min, ~35g protein."
+    "Mash drained tuna with Greek yogurt, mustard, hot sauce, lemon, pickle "
+    "& red onion; top cheddar, cucumber, crushed crackers—creamy, spicy, "
+    "crunchy, no-cook, 4 min, ~35g protein."
 )
 
 

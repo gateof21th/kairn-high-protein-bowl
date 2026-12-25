@@ -6,7 +6,7 @@
 
 A pure-Python entry for the make.fun competition. Running `main.py` writes one vivid, plain-text recipe line to `/output/entry.txt`.
 
-The bowl pairs canned tuna and Greek yogurt for roughly 35g protein, with hot sauce, lemon, pickle, red onion, black pepper, cheddar, cucumber, and crushed crackers for spicy, tangy crunch — no cooking and ready in about four minutes. The final line was tightened to fit the competition's 180-character gate without losing the flavor cues.
+The bowl pairs drained canned tuna (so it never turns watery) and Greek yogurt for roughly 35g protein, with mustard, hot sauce, lemon, pickle, and red onion for tang, plus cheddar, cucumber, and crushed crackers for crunch — fully no-cook and ready in about four minutes. The final line sits just under the competition's 180-character gate, keeping a little headroom without losing the flavor cues.
 
 ## Run
 
